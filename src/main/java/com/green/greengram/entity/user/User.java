@@ -1,6 +1,7 @@
-package com.green.greengram.entity;
+package com.green.greengram.entity.user;
 
 import com.green.greengram.config.enumcode.model.EnumUserRole;
+import com.green.greengram.entity.UpdatedAt;
 import jakarta.persistence.*;
 import lombok.EqualsAndHashCode;
 import lombok.Getter;
@@ -13,7 +14,7 @@ import java.util.List;
 @Getter
 @Setter
 @EqualsAndHashCode
-public class User extends UpdatedAt{
+public class User extends UpdatedAt {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long userId;
